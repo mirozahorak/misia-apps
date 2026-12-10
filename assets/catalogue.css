@@ -142,6 +142,9 @@ header > .sub, .app-head .sub { margin-top: .5rem; }
 .note { margin-top: .65rem; font-size: .9rem; }
 .wordcast-features { padding-left: 1.15rem; color: var(--muted); }
 .wordcast-features li + li { margin-top: .35rem; }
+.whats-new { margin: 1.75rem 0; border-top: 1px solid var(--line); padding-top: 1.25rem; }
+.whats-new ul { max-width: 69ch; margin: .75rem 0 0; padding-left: 1.15rem; }
+.whats-new li + li { margin-top: .35rem; }
 .screens { margin: 1.75rem 0; border-top: 1px solid var(--line); padding-top: 1.25rem; }
 .gallery {
   display: grid;
