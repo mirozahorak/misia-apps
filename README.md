@@ -25,6 +25,7 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 | Misia Akcie/Events | [privacy](https://mirozahorak.github.io/misia-apps/events/privacy/) | [support](https://mirozahorak.github.io/misia-apps/events/support/) |
 | Misia Songbook | [privacy](https://mirozahorak.github.io/misia-apps/songbook/privacy/) | [support](https://mirozahorak.github.io/misia-apps/songbook/support/) |
 | Misia Bible Timeline | [privacy](https://mirozahorak.github.io/misia-apps/bible-timeline/privacy/) | [support](https://mirozahorak.github.io/misia-apps/bible-timeline/support/) |
+| Misia Bible (iPhone, iPad, Mac App Store) | [privacy](https://mirozahorak.github.io/misia-apps/bible/privacy/) | [support](https://mirozahorak.github.io/misia-apps/bible/support/) |
 | MyBible.rs | [privacy](https://mirozahorak.github.io/misia-apps/mybible/privacy/) | [support](https://mirozahorak.github.io/misia-apps/mybible/support/) |
 | Misia Rádio | [privacy](https://mirozahorak.github.io/misia-apps/radio/privacy/) | [support](https://mirozahorak.github.io/misia-apps/radio/support/) |
 | Misia Tape Identifier | [privacy](https://mirozahorak.github.io/misia-apps/tape-verifier/privacy/) | [support](https://mirozahorak.github.io/misia-apps/tape-verifier/support/) |
