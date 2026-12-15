@@ -10,7 +10,7 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 | **[Misia Spevník/Songbook](songbook/)** | A Christian songbook with over 2,900 hymns in eight languages that works offline | Android, iPhone, iPad |
 | **[Misia Biblická časová os](bible-timeline/)** | Bible and Christian history on one timeline, with scripture, also offline | Android, iPhone, iPad |
 | **[MyBible.rs](mybible/)** | Bible study on the Mac: translations side by side, fast search, notes and studies; works with MyBible modules and includes the King James Version | macOS (Apple Silicon and Intel, notarized) |
-| **[Misia Rádio](radio/)** | Misia's internet radio: sermons, songs and audiobooks live, with scripture, lyrics and the week's programme | Android |
+| **[Misia Rádio](radio/)** | Misia's internet radio: sermons, songs and audiobooks live, with scripture, lyrics and the week's programme | Android, iPhone, iPad |
 | **[Misia Wordcast](wordcast/)** | Sermon search, offline listening, and Standard and Simple modes | Android (Google Play test or APK), iPhone/iPad (App Store) |
 | **[DeliveryTracker](deliverytracker/)** | Equipment delivery records for churches (for authorised mission staff) | Android |
 | **[Misia Audiobooks](audiobooks/)** | Christian audiobooks and circular letters | Web listening, mobile release in preparation |
@@ -43,7 +43,7 @@ Contact: [info@misia.sk](mailto:info@misia.sk) · [www.misia.sk](https://www.mis
 
 ## Store availability
 
-Reader, Songbook, Events, Bible Timeline and Misia Wordcast are publicly available on the Apple App Store. Their links were verified against Apple's Slovak public catalogue.
+Reader, Radio, Songbook, Events, Bible Timeline and Misia Wordcast are publicly available on the Apple App Store. Their links were verified against Apple's Slovak public catalogue.
 
 Radio, Reader and Misia Wordcast have active Google Play tests. Choose **Get the Android app** on a detail page. Join [Misia App Testers](https://groups.google.com/g/misia-app-testers/about) once with the account you use in Google Play, then return to the app page to join that app’s test and install it. Apps with a test in preparation show when their Play link is pending.
 
