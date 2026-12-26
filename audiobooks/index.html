@@ -6,7 +6,7 @@
   <title>Misia Audiobooks</title>
   <link rel="icon" href="../assets/audiobooks-icon.png">
   <link rel="stylesheet" href="../assets/catalogue.css?v=20261210">
-  <script src="../assets/catalogue.js?v=20261210" defer></script>
+  <script src="../assets/catalogue.js?v=20261226a" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -43,13 +43,49 @@
             </li>
           </ol>
         </details>
+        <div class="apk-fallback">
+          <p class="note apk-alternative" data-i18n="apkAlternative">Chcete aplikáciu používať bez zapojenia do testu? Stiahnite si APK priamo.</p>
+          <div class="buttons">
+            <a class="download-badge" target="_blank" rel="noopener" data-app-download href="https://github.com/mirozahorak/misia-apps/releases/download/audiobooks-latest/misia-audiobooks.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m17.6 9.48 1.84-3.18a.6.6 0 0 0-1.04-.6l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.7 5.7a.6.6 0 0 0-1.04.6L6.5 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52ZM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z"/></svg><span><small data-i18n="downloadApk">Stiahnuť APK</small><strong>Android</strong></span></a>
+          </div>
+          <p class="note">
+        <span data-i18n="latestVersion">Aktuálna verzia</span>:
+        <strong>1.0.0 (27)</strong>
+        · <span>26. 12. 2026</span>
+      </p>
+          <p class="note" data-i18n="audioNote">Android 7.0 a novší. Účet nepotrebujete. Pri inštalácii APK povoľte inštaláciu z prehliadača.</p>
+        </div>
+      </section>
+      <section class="action apple-download">
+        <h2>App Store</h2>
+        <p class="note" data-i18n="audioAppleSoon">Verziu pre iPhone a iPad pripravujeme na vydanie v App Store.</p>
       </section>
     </div>
-    <p class="note release-notice" data-i18n="releasePending">Aplikáciu pripravujeme na vydanie.</p>
+    <section class="whats-new">
+      <h2>Android 1.0.0 (27)</h2>
+      <p data-i18n="audioAndroidRelease">Prvé vydanie. Vyberte si knihu, brožúru alebo obežník vo svojom jazyku, stiahnite si kapitoly na počúvanie bez internetu a pokračujte tam, kde ste prestali. K dispozícii je rýchlosť prehrávania, časovač spánku a prehľad počúvania.</p>
+    </section>
+    <section class="screens">
+      <h2 data-i18n="screenshots">Snímky obrazovky</h2>
+      <div class="gallery">
+        <figure>
+          <a href="screenshots/library.webp" aria-labelledby="caption-0"><img src="screenshots/library.webp" width="736" height="1600" alt="" loading="lazy"></a>
+          <figcaption id="caption-0" data-i18n="audioShot0">Knižnica audiokníh, brožúr a obežníkov.</figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/book.webp" aria-labelledby="caption-1"><img src="screenshots/book.webp" width="736" height="1600" alt="" loading="lazy"></a>
+          <figcaption id="caption-1" data-i18n="audioShot1">Kniha a jej kapitoly.</figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/player.webp" aria-labelledby="caption-2"><img src="screenshots/player.webp" width="736" height="1600" alt="" loading="lazy"></a>
+          <figcaption id="caption-2" data-i18n="audioShot2">Prehrávač s rýchlosťou a časovačom spánku.</figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
   <footer class="app-footer">
-    <a href="mailto:info@misia.sk?subject=Misia%20Audiobooks%20privacy" data-i18n="privacyContact">Otázky o súkromí</a>
-    <a href="mailto:info@misia.sk?subject=Misia%20Audiobooks" data-i18n="linkSupport">Podpora</a>
+    <a href="privacy/" data-i18n="linkPrivacy">Ochrana súkromia</a>
+    <a href="support/" data-i18n="linkSupport">Podpora</a>
     <a href="https://nasa.misia.sk">nasa.misia.sk</a>
   </footer>
 </div>

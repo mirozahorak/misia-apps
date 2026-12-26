@@ -13,7 +13,7 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 | **[Misia Rádio](radio/)** | Misia's internet radio: sermons, songs and audiobooks live, with scripture, lyrics and the week's programme | Android, iPhone, iPad |
 | **[Misia Wordcast](wordcast/)** | Sermon search, offline listening, and Standard and Simple modes | Android (Google Play test or APK), iPhone/iPad (App Store) |
 | **[DeliveryTracker](deliverytracker/)** | Equipment delivery records for churches (for authorised mission staff) | Android |
-| **[Misia Audiobooks](audiobooks/)** | Christian audiobooks and circular letters | Web listening, mobile release in preparation |
+| **[Misia Audiobooks](audiobooks/)** | Christian audiobooks and circular letters | Android, web listening (App Store version in preparation) |
 | **[Misia Tape Identifier](tape-verifier/)** | Check whether a physical tape has already been digitized | Mobile release in preparation |
 | **[Misia.sk Missions](mission/)** | Help requests, churches and receipts showing how the money was spent (for mission workers and church leaders) | Android |
 
@@ -28,7 +28,7 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 | MyBible.rs | [privacy](https://mirozahorak.github.io/misia-apps/mybible/privacy/) | [support](https://mirozahorak.github.io/misia-apps/mybible/support/) |
 | Misia Rádio | [privacy](https://mirozahorak.github.io/misia-apps/radio/privacy/) | [support](https://mirozahorak.github.io/misia-apps/radio/support/) |
 | Misia Tape Identifier | [privacy](https://mirozahorak.github.io/misia-apps/tape-verifier/privacy/) | [support](https://mirozahorak.github.io/misia-apps/tape-verifier/support/) |
-| Misia Audiobooks | [privacy questions](mailto:info@misia.sk?subject=Misia%20Audiobooks%20privacy) | [support](mailto:info@misia.sk?subject=Misia%20Audiobooks) |
+| Misia Audiobooks | [privacy](https://mirozahorak.github.io/misia-apps/audiobooks/privacy/) | [support](https://mirozahorak.github.io/misia-apps/audiobooks/support/) |
 | Misia Wordcast | [privacy](https://mirozahorak.github.io/misia-apps/wordcast/privacy/) | [support](https://mirozahorak.github.io/misia-apps/wordcast/support/) |
 | DeliveryTracker | — | [support](https://mirozahorak.github.io/misia-apps/deliverytracker/support/) |
 | Misia.sk Missions | [privacy](https://mirozahorak.github.io/misia-apps/mission/privacy/) | [support](https://mirozahorak.github.io/misia-apps/mission/support/) |
