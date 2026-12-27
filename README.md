@@ -16,6 +16,7 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 | **[Misia Audiobooks](audiobooks/)** | Christian audiobooks and circular letters | Android, web listening (App Store version in preparation) |
 | **[Misia Tape Identifier](tape-verifier/)** | Check whether a physical tape has already been digitized | Mobile release in preparation |
 | **[Misia.sk Missions](mission/)** | Help requests, churches and receipts showing how the money was spent (for mission workers and church leaders) | Android |
+| **[Neon Live](neon-live/)** | Live church interpretation audio, captions and automatic Bible verse pop-ups over local Wi-Fi | Android |
 
 ## Privacy and support
 
@@ -33,6 +34,7 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 | Misia Wordcast | [privacy](https://mirozahorak.github.io/misia-apps/wordcast/privacy/) | [support](https://mirozahorak.github.io/misia-apps/wordcast/support/) |
 | DeliveryTracker | — | [support](https://mirozahorak.github.io/misia-apps/deliverytracker/support/) |
 | Misia.sk Missions | [privacy](https://mirozahorak.github.io/misia-apps/mission/privacy/) | [support](https://mirozahorak.github.io/misia-apps/mission/support/) |
+| Neon Live | [privacy](https://mirozahorak.github.io/misia-apps/neon-live/privacy/) | [support](https://mirozahorak.github.io/misia-apps/neon-live/support/) |
 
 Open an app page from the catalogue to see its downloads, installation instructions and available screenshots. The macOS app is a signed and notarized DMG: open it and drag the app to Applications. Direct Android downloads are distributed as APK files. When installing,
 Android asks you to allow installing apps from your browser; this is normal
