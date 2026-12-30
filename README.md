@@ -5,7 +5,7 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 
 | App | What it is | Platforms |
 | --- | --- | --- |
-| **[Misia.sk Reader](reader/)** | Christian books, circular letters and sermon transcripts, with offline reading, search, bookmarks and notes | iPhone/iPad (App Store), Android (Google Play test) |
+| **[Misia.sk Reader](reader/)** | Christian books, circular letters and sermon transcripts, with offline reading, search, bookmarks and notes | iPhone/iPad (App Store), Android (Google Play test or APK) |
 | **[Misia Akcie/Events](events/)** | Events, meetings and sermons — the next event for everyone; full event details, sermon recordings and live broadcasts after sign-in | Android, iPhone, iPad |
 | **[Misia Spevník/Songbook](songbook/)** | A Christian songbook with over 4,200 hymns in 11 languages that works offline | Android, iPhone, iPad |
 | **[Misia Biblická časová os](bible-timeline/)** | Bible and Christian history on one timeline, with scripture, also offline | Android, iPhone, iPad |
