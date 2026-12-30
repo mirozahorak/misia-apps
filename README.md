@@ -35,6 +35,7 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 | DeliveryTracker | — | [support](https://mirozahorak.github.io/misia-apps/deliverytracker/support/) |
 | Misia.sk Missions | [privacy](https://mirozahorak.github.io/misia-apps/mission/privacy/) | [support](https://mirozahorak.github.io/misia-apps/mission/support/) |
 | Neon Live | [privacy](https://mirozahorak.github.io/misia-apps/neon-live/privacy/) | [support](https://mirozahorak.github.io/misia-apps/neon-live/support/) |
+| Misia Translators (translation teams, not in the catalogue yet) | [privacy](https://mirozahorak.github.io/misia-apps/translators/privacy/) | [support](https://mirozahorak.github.io/misia-apps/translators/support/) |
 
 Open an app page from the catalogue to see its downloads, installation instructions and available screenshots. The macOS app is a signed and notarized DMG: open it and drag the app to Applications. Direct Android downloads are distributed as APK files. When installing,
 Android asks you to allow installing apps from your browser; this is normal
