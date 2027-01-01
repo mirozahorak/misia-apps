@@ -12,7 +12,7 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 | **[MyBible.rs](mybible/)** | Bible study on the Mac: translations side by side, fast search, notes and studies; works with MyBible modules and includes the King James Version | macOS (Apple Silicon and Intel, notarized) |
 | **[Misia Rádio](radio/)** | Misia's internet radio: sermons, songs and audiobooks live, with scripture, lyrics and the week's programme | Android, iPhone, iPad |
 | **[Misia Wordcast](wordcast/)** | Sermon search, offline listening, and Standard and Simple modes | Android (Google Play test or APK), iPhone/iPad (App Store) |
-| **[SermonSearch](sermonsearch/)** | Search and read sermon transcripts, books and circular letters on a computer, also offline | Windows 10/11 (test version, ZIP) |
+| **[SermonSearch](sermonsearch/)** | Search, read and listen to sermons, books and the Bible on a computer, also offline | Windows 10/11 (test version, ZIP) |
 | **[DeliveryTracker](deliverytracker/)** | Equipment delivery records for churches (for authorised mission staff) | Android |
 | **[Misia Audiobooks](audiobooks/)** | Christian audiobooks and circular letters | Android, web listening (App Store version in preparation) |
 | **[Misia Tape Identifier](tape-verifier/)** | Check whether a physical tape has already been digitized | Mobile release in preparation |
