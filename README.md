@@ -12,6 +12,7 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 | **[MyBible.rs](mybible/)** | Bible study on the Mac: translations side by side, fast search, notes and studies; works with MyBible modules and includes the King James Version | macOS (Apple Silicon and Intel, notarized) |
 | **[Misia Rádio](radio/)** | Misia's internet radio: sermons, songs and audiobooks live, with scripture, lyrics and the week's programme | Android, iPhone, iPad |
 | **[Misia Wordcast](wordcast/)** | Sermon search, offline listening, and Standard and Simple modes | Android (Google Play test or APK), iPhone/iPad (App Store) |
+| **[SermonSearch](sermonsearch/)** | Search and read sermon transcripts, books and circular letters on a computer, also offline | Windows 10/11 (test version, ZIP) |
 | **[DeliveryTracker](deliverytracker/)** | Equipment delivery records for churches (for authorised mission staff) | Android |
 | **[Misia Audiobooks](audiobooks/)** | Christian audiobooks and circular letters | Android, web listening (App Store version in preparation) |
 | **[Misia Tape Identifier](tape-verifier/)** | Check whether a physical tape has already been digitized | Mobile release in preparation |
@@ -32,12 +33,13 @@ Apps of Misia (Slobodná ľudová misia), available for download at
 | Misia Tape Identifier | [privacy](https://mirozahorak.github.io/misia-apps/tape-verifier/privacy/) | [support](https://mirozahorak.github.io/misia-apps/tape-verifier/support/) |
 | Misia Audiobooks | [privacy](https://mirozahorak.github.io/misia-apps/audiobooks/privacy/) | [support](https://mirozahorak.github.io/misia-apps/audiobooks/support/) |
 | Misia Wordcast | [privacy](https://mirozahorak.github.io/misia-apps/wordcast/privacy/) | [support](https://mirozahorak.github.io/misia-apps/wordcast/support/) |
+| SermonSearch | [privacy](https://mirozahorak.github.io/misia-apps/sermonsearch/privacy/) | [support](https://mirozahorak.github.io/misia-apps/sermonsearch/support/) |
 | DeliveryTracker | — | [support](https://mirozahorak.github.io/misia-apps/deliverytracker/support/) |
 | Misia.sk Missions | [privacy](https://mirozahorak.github.io/misia-apps/mission/privacy/) | [support](https://mirozahorak.github.io/misia-apps/mission/support/) |
 | Neon Live | [privacy](https://mirozahorak.github.io/misia-apps/neon-live/privacy/) | [support](https://mirozahorak.github.io/misia-apps/neon-live/support/) |
 | Misia Translators (translation teams, not in the catalogue yet) | [privacy](https://mirozahorak.github.io/misia-apps/translators/privacy/) | [support](https://mirozahorak.github.io/misia-apps/translators/support/) |
 
-Open an app page from the catalogue to see its downloads, installation instructions and available screenshots. The macOS app is a signed and notarized DMG: open it and drag the app to Applications. Direct Android downloads are distributed as APK files. When installing,
+Open an app page from the catalogue to see its downloads, installation instructions and available screenshots. The macOS app is a signed and notarized DMG: open it and drag the app to Applications. The Windows app is a ZIP file: extract it and start the program inside. It is not signed yet, so Windows shows a warning at the first start. Direct Android downloads are distributed as APK files. When installing,
 Android asks you to allow installing apps from your browser; this is normal
 for apps distributed outside Google Play.
 
@@ -52,6 +54,10 @@ Reader, Radio, Songbook, Events, Bible Timeline and Misia Wordcast are publicly 
 Radio, Reader and Misia Wordcast have active Google Play tests. Choose **Get the Android app** on a detail page. Join [Misia App Testers](https://groups.google.com/g/misia-app-testers/about) once with the account you use in Google Play, then return to the app page to join that app’s test and install it. Apps with a test in preparation show when their Play link is pending.
 
 This catalogue is for Misia apps; Builder for BuildTrack has a separate business audience.
+
+## SermonSearch releases
+
+The build in the private SermonSearch-Windows repository publishes here by itself. It adds a `sermonsearch-v<version>-<build>` release, replaces the file in `sermonsearch-latest` and updates `sermonsearch/release.json`, which the app page reads.
 
 ## Language-specific links
 

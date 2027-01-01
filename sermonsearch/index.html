@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SermonSearch</title>
+  <meta name="description" content="Search sermons and books on your Windows computer, also offline.">
+  <link rel="icon" href="../assets/sermonsearch-icon.png">
+  <link rel="stylesheet" href="../assets/catalogue.css?v=20270101">
+  <script src="../assets/catalogue.js?v=20270101" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <a href="../#sermonsearch" data-keep-language data-i18n="allApps">Všetky aplikácie</a>
+    <nav class="lang" aria-label="Language">
+      <button type="button" data-lang="sk" lang="sk" aria-label="Slovenčina" aria-pressed="true">SK</button>
+      <button type="button" data-lang="cs" lang="cs" aria-label="Čeština" aria-pressed="false">CS</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </nav>
+  </header>
+  <main>
+    <div class="app-head">
+      <img src="../assets/sermonsearch-icon.png" width="82" height="82" alt="">
+      <div><h1>SermonSearch</h1><div class="sub" data-i18n="sermonsearchSub">Vyhľadávanie v kázňach a knihách na počítači s Windows</div></div>
+    </div>
+    <p class="desc" data-i18n="sermonsearchDesc">SermonSearch prehľadá prepisy kázní, knihy a obežníky Misie a otvorí text presne na nájdenom mieste. Texty v slovenčine, nemčine a angličtine si stiahne pri prvom spustení a potom funguje aj bez internetu. Bez účtu a bez reklamy.</p>
+    <section class="updates-link" aria-label="App update emails">
+      <p id="download-update-prompt" tabindex="-1" data-i18n="downloadUpdatePrompt" hidden>Chcete vedieť, keď vyjde ďalšia verzia tejto aplikácie?</p>
+      <a class="btn" href="https://nasa.misia.sk/app-updates/subscribe?locale=sk" data-update-subscription data-i18n="subscribeUpdates">Dostávať novinky o aplikáciách e-mailom</a>
+    </section>
+    <div class="actions">
+        <section class="action">
+          <h2 data-i18n="windowsHeading">Windows · testovacia verzia</h2>
+          <div class="buttons">
+            <a class="download-badge" id="sermonsearch-download" data-app-download hidden href="https://github.com/mirozahorak/misia-apps/releases/download/sermonsearch-latest/SermonSearch.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.6 10.5 4.5v7H3zm8.5-1.25L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.4zm8.5 0H21V21l-9.5-1.35z"/></svg><span><small data-i18n="downloadZip">Stiahnuť ZIP</small><strong>Windows</strong></span></a>
+          </div>
+          <p class="note" id="sermonsearch-pending" data-i18n="ssPending">Verzia pre Windows sa pripravuje. Stiahnutie bude dostupné čoskoro.</p>
+          <p class="note" id="sermonsearch-release-info" hidden>
+            <span data-i18n="latestVersion">Aktuálna verzia</span>:
+            <strong id="sermonsearch-version"></strong>
+            · <span id="sermonsearch-version-date"></span>
+          </p>
+          <p class="note" data-i18n="sermonsearchNote">Windows 11 alebo Windows 10 (22H2), počítač s procesorom Intel alebo AMD. Nič sa neinštaluje.</p>
+        </section>
+    </div>
+    <section class="whats-new">
+      <h2 data-i18n="ssInstall">Ako aplikáciu spustiť</h2>
+      <ol>
+        <li data-i18n="ssStep1">Kliknite na stiahnutý súbor pravým tlačidlom a vyberte Extrahovať všetko.</li>
+        <li data-i18n="ssStep2">V rozbalenom priečinku SermonSearch spustite SermonSearch.exe.</li>
+        <li data-i18n="ssStep3">Aplikácia ešte nie je podpísaná, preto Windows pri prvom spustení zobrazí upozornenie. Vyberte Ďalšie informácie a potom Spustiť aj tak.</li>
+        <li data-i18n="ssStep4">Pri prvom spustení zostaňte pripojení na internet, kým sa stiahnu kázne a knihy (asi 110 MB).</li>
+      </ol>
+    </section>
+    <section class="features">
+      <h2 data-i18n="featuresHeading">Čo aplikácia dokáže</h2>
+      <ul class="feature-list">
+        <li><h3 data-i18n="ssF1t">Rýchle vyhľadávanie</h3><p data-i18n="ssF1d">Výsledky sa zobrazujú už počas písania. Na diakritike ani veľkosti písmen nezáleží a presnú frázu nájdete pomocou úvodzoviek.</p></li>
+        <li><h3 data-i18n="ssF2t">Miesta z Písma</h3><p data-i18n="ssF2d">Napíšte napríklad John 3:16 a zobrazia sa texty, ktoré tento verš uvádzajú.</p></li>
+        <li><h3 data-i18n="ssF3t">Pohodlné čítanie</h3><p data-i18n="ssF3d">Nastavte si písmo, veľkosť, riadkovanie, šírku textu a farbu papiera. K dispozícii je svetlý aj tmavý vzhľad.</p></li>
+        <li><h3 data-i18n="ssF4t">Aj bez internetu</h3><p data-i18n="ssF4d">Stiahnuté texty zostanú v počítači. Nové a opravené sa doplnia pri ďalšom spustení s internetom.</p></li>
+      </ul>
+    </section>
+    <section class="screens">
+      <h2 data-i18n="screenshots">Snímky obrazovky</h2>
+      <div class="gallery gallery-wide">
+        <figure>
+          <a href="screenshots/search.webp" aria-labelledby="ssShotSearch">
+            <img src="screenshots/search.webp" width="1600" height="850" alt="" loading="lazy">
+          </a>
+          <figcaption id="ssShotSearch" data-i18n="ssShotSearch">Výsledky vyhľadávania vedľa otvorenej kázne (ukážkové texty)</figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/book.webp" aria-labelledby="ssShotBook">
+            <img src="screenshots/book.webp" width="1600" height="850" alt="" loading="lazy">
+          </a>
+          <figcaption id="ssShotBook" data-i18n="ssShotBook">Kniha s výberom kapitoly (ukážkové texty)</figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/sepia.webp" aria-labelledby="ssShotSepia">
+            <img src="screenshots/sepia.webp" width="1600" height="850" alt="" loading="lazy">
+          </a>
+          <figcaption id="ssShotSepia" data-i18n="ssShotSepia">Čítanie na sépiovom papieri (ukážkové texty)</figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/dark.webp" aria-labelledby="ssShotDark">
+            <img src="screenshots/dark.webp" width="1600" height="850" alt="" loading="lazy">
+          </a>
+          <figcaption id="ssShotDark" data-i18n="ssShotDark">Tmavý vzhľad (ukážkové texty)</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="app-footer">
+    <a href="privacy/" data-i18n="linkPrivacy">Ochrana súkromia</a>
+    <a href="support/" data-i18n="linkSupport">Podpora</a>
+    <a href="https://nasa.misia.sk">nasa.misia.sk</a>
+  </footer>
+</div>
+</body>
+</html>

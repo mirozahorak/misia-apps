@@ -112,7 +112,7 @@ const I18N = {
     neonLiveShot0: "Pripojenie cez miestnu Wi-Fi, QR kód, adresu servera alebo interaktívnu ukážku.",
     neonLiveShot1: "Živé titulky, automatické biblické verše a okamžité stíšenie zvuku.",
     neonLiveShot2: "Okamžité prepínanie jazyka tlmočenia jedným ťuknutím.",
-    tagline: "Aplikácie Misie — na stiahnutie pre Android, iOS a macOS.",
+    tagline: "Aplikácie Misie — na stiahnutie pre Android, iOS, macOS a Windows.",
     eventsSub: "Akcie, zhromaždenia a kázne — vždy poruke",
     eventsDesc: "Informácie o najbližšej akcii a zhromaždeniach sú dostupné pre všetkých. Po prihlásení získate úplné informácie o akcii, MP3 nahrávky kázní a živé vysielania. K dispozícii v slovenčine, češtine, angličtine a nemčine.",
     btnAppStore: "Stiahnuť pre iPhone (App Store)",
@@ -128,6 +128,29 @@ const I18N = {
     timelineNote: "Pri inštalácii APK povoľte „Inštalovať z neznámych zdrojov“. Prihlásenie nie je potrebné.",
     linkPrivacy: "Ochrana súkromia",
     linkSupport: "Podpora",
+    sermonsearchSub: "Vyhľadávanie v kázňach a knihách na počítači s Windows",
+    sermonsearchDesc: "SermonSearch prehľadá prepisy kázní, knihy a obežníky Misie a otvorí text presne na nájdenom mieste. Texty v slovenčine, nemčine a angličtine si stiahne pri prvom spustení a potom funguje aj bez internetu. Bez účtu a bez reklamy.",
+    windowsHeading: "Windows · testovacia verzia",
+    ssPending: "Verzia pre Windows sa pripravuje. Stiahnutie bude dostupné čoskoro.",
+    downloadZip: "Stiahnuť ZIP",
+    sermonsearchNote: "Windows 11 alebo Windows 10 (22H2), počítač s procesorom Intel alebo AMD. Nič sa neinštaluje.",
+    ssInstall: "Ako aplikáciu spustiť",
+    ssStep1: "Kliknite na stiahnutý súbor pravým tlačidlom a vyberte Extrahovať všetko.",
+    ssStep2: "V rozbalenom priečinku SermonSearch spustite SermonSearch.exe.",
+    ssStep3: "Aplikácia ešte nie je podpísaná, preto Windows pri prvom spustení zobrazí upozornenie. Vyberte Ďalšie informácie a potom Spustiť aj tak.",
+    ssStep4: "Pri prvom spustení zostaňte pripojení na internet, kým sa stiahnu kázne a knihy (asi 110 MB).",
+    ssF1t: "Rýchle vyhľadávanie",
+    ssF1d: "Výsledky sa zobrazujú už počas písania. Na diakritike ani veľkosti písmen nezáleží a presnú frázu nájdete pomocou úvodzoviek.",
+    ssF2t: "Miesta z Písma",
+    ssF2d: "Napíšte napríklad John 3:16 a zobrazia sa texty, ktoré tento verš uvádzajú.",
+    ssF3t: "Pohodlné čítanie",
+    ssF3d: "Nastavte si písmo, veľkosť, riadkovanie, šírku textu a farbu papiera. K dispozícii je svetlý aj tmavý vzhľad.",
+    ssF4t: "Aj bez internetu",
+    ssF4d: "Stiahnuté texty zostanú v počítači. Nové a opravené sa doplnia pri ďalšom spustení s internetom.",
+    ssShotSearch: "Výsledky vyhľadávania vedľa otvorenej kázne (ukážkové texty)",
+    ssShotBook: "Kniha s výberom kapitoly (ukážkové texty)",
+    ssShotSepia: "Čítanie na sépiovom papieri (ukážkové texty)",
+    ssShotDark: "Tmavý vzhľad (ukážkové texty)",
     mybibleSub: "Štúdium Biblie na Macu — preklady, porovnanie, vyhľadávanie a poznámky",
     mybibleDesc: "MyBible.rs je pokojné miesto na čítanie a štúdium Písma na Macu. Otvorte viac prekladov vedľa seba, prehľadajte celú Bibliu za okamih, píšte si poznámky a zbierajte miesta do vlastných štúdií. Funguje s modulmi formátu MyBible a anglická King James Version je priložená. Všetko zostáva vo vašom počítači — bez účtu a bez reklamy.",
     macHeading: "macOS",
@@ -307,7 +330,7 @@ const I18N = {
     neonLiveShot0: "Připojení přes místní Wi-Fi, QR kód, adresu serveru nebo interaktivní ukázku.",
     neonLiveShot1: "Živé titulky, automatické biblické verše a okamžité ztlumení zvuku.",
     neonLiveShot2: "Okamžité přepínání jazyka tlumočení jedním klepnutím.",
-    tagline: "Aplikace Misie — ke stažení pro Android, iOS a macOS.",
+    tagline: "Aplikace Misie — ke stažení pro Android, iOS, macOS a Windows.",
     eventsSub: "Akce, shromáždění a kázání — vždy po ruce",
     eventsDesc: "Informace o nejbližší akci a shromážděních jsou dostupné všem. Po přihlášení získáte úplné informace o akci, MP3 nahrávky kázání a živá vysílání. K dispozici ve slovenštině, češtině, angličtině a němčině.",
     btnAppStore: "Stáhnout pro iPhone (App Store)",
@@ -323,6 +346,29 @@ const I18N = {
     timelineNote: "Při instalaci APK povolte „Instalovat z neznámých zdrojů“. Přihlášení není potřeba.",
     linkPrivacy: "Ochrana soukromí",
     linkSupport: "Podpora",
+    sermonsearchSub: "Vyhledávání v kázáních a knihách na počítači s Windows",
+    sermonsearchDesc: "SermonSearch prohledá přepisy kázání, knihy a oběžníky Misie a otevře text přesně na nalezeném místě. Texty ve slovenštině, němčině a angličtině si stáhne při prvním spuštění a potom funguje i bez internetu. Bez účtu a bez reklamy.",
+    windowsHeading: "Windows · testovací verze",
+    ssPending: "Verze pro Windows se připravuje. Stažení bude dostupné brzy.",
+    downloadZip: "Stáhnout ZIP",
+    sermonsearchNote: "Windows 11 nebo Windows 10 (22H2), počítač s procesorem Intel nebo AMD. Nic se neinstaluje.",
+    ssInstall: "Jak aplikaci spustit",
+    ssStep1: "Klikněte na stažený soubor pravým tlačítkem a vyberte Extrahovat vše.",
+    ssStep2: "V rozbalené složce SermonSearch spusťte SermonSearch.exe.",
+    ssStep3: "Aplikace ještě není podepsaná, proto Windows při prvním spuštění zobrazí upozornění. Vyberte Další informace a potom Přesto spustit.",
+    ssStep4: "Při prvním spuštění zůstaňte připojeni k internetu, dokud se nestáhnou kázání a knihy (asi 110 MB).",
+    ssF1t: "Rychlé vyhledávání",
+    ssF1d: "Výsledky se zobrazují už během psaní. Na diakritice ani velikosti písmen nezáleží a přesnou frázi najdete pomocí uvozovek.",
+    ssF2t: "Místa z Písma",
+    ssF2d: "Napište například John 3:16 a zobrazí se texty, které tento verš uvádějí.",
+    ssF3t: "Pohodlné čtení",
+    ssF3d: "Nastavte si písmo, velikost, řádkování, šířku textu a barvu papíru. K dispozici je světlý i tmavý vzhled.",
+    ssF4t: "I bez internetu",
+    ssF4d: "Stažené texty zůstanou v počítači. Nové a opravené se doplní při dalším spuštění s internetem.",
+    ssShotSearch: "Výsledky vyhledávání vedle otevřeného kázání (ukázkové texty)",
+    ssShotBook: "Kniha s výběrem kapitoly (ukázkové texty)",
+    ssShotSepia: "Čtení na sépiovém papíru (ukázkové texty)",
+    ssShotDark: "Tmavý vzhled (ukázkové texty)",
     mybibleSub: "Studium Bible na Macu — překlady, srovnání, vyhledávání a poznámky",
     mybibleDesc: "MyBible.rs je klidné místo pro čtení a studium Písma na Macu. Otevřete více překladů vedle sebe, prohledejte celou Bibli během okamžiku, pište si poznámky a sbírejte místa do vlastních studií. Funguje s moduly formátu MyBible a anglická King James Version je přiložena. Všechno zůstává ve vašem počítači — bez účtu a bez reklamy.",
     macHeading: "macOS",
@@ -502,7 +548,7 @@ const I18N = {
     neonLiveShot0: "Connect over local Wi-Fi, QR code, manual address, or try the interactive demo.",
     neonLiveShot1: "Live captions, automatic Bible verse pop-ups, and one-tap mute.",
     neonLiveShot2: "Switch interpretation languages instantly in one tap.",
-    tagline: "Misia apps — downloads for Android, iOS and macOS.",
+    tagline: "Misia apps — downloads for Android, iOS, macOS and Windows.",
     eventsSub: "Events, church services and sermons — always at hand",
     eventsDesc: "Upcoming event and church-service info is open to everyone. Sign in for complete event information, MP3 sermon recordings and live broadcasts. Available in Slovak, Czech, English and German.",
     btnAppStore: "Download for iPhone (App Store)",
@@ -518,6 +564,29 @@ const I18N = {
     timelineNote: "Allow installing from unknown sources when you install the APK. No sign-in is needed.",
     linkPrivacy: "Privacy",
     linkSupport: "Support",
+    sermonsearchSub: "Search sermons and books on your Windows computer",
+    sermonsearchDesc: "SermonSearch searches Misia's sermon transcripts, books and circular letters and opens the text exactly where the match is. It downloads the English, German and Slovak texts at the first start and then works offline. No account and no ads.",
+    windowsHeading: "Windows · test version",
+    ssPending: "The Windows version is being prepared. The download will be available soon.",
+    downloadZip: "Download ZIP",
+    sermonsearchNote: "Windows 11 or Windows 10 (22H2), on a computer with an Intel or AMD processor. Nothing needs to be installed.",
+    ssInstall: "How to start the app",
+    ssStep1: "Right-click the downloaded file and choose Extract All.",
+    ssStep2: "Open the extracted SermonSearch folder and start SermonSearch.exe.",
+    ssStep3: "The app is not signed yet, so Windows shows a warning at the first start. Choose More info, then Run anyway.",
+    ssStep4: "Stay online at the first start until the sermons and books have been downloaded (about 110 MB).",
+    ssF1t: "Fast search",
+    ssF1d: "Results appear as you type. Accents and capitals do not matter, and quotation marks find an exact phrase.",
+    ssF2t: "Bible references",
+    ssF2d: "Type John 3:16, for example, to see the texts that cite this verse.",
+    ssF3t: "Comfortable reading",
+    ssF3d: "Choose the font, size, line spacing, text width and paper colour. Light and dark themes are available.",
+    ssF4t: "Works offline",
+    ssF4d: "Downloaded texts stay on your computer. New and corrected ones are added the next time you start the app online.",
+    ssShotSearch: "Search results next to an open sermon (sample texts)",
+    ssShotBook: "A book with its chapter list (sample texts)",
+    ssShotSepia: "Reading on sepia paper (sample texts)",
+    ssShotDark: "Dark theme (sample texts)",
     mybibleSub: "Bible study on the Mac — translations, comparison, search and notes",
     mybibleDesc: "MyBible.rs is a calm place to read and study Scripture on your Mac. Open several translations side by side, search the whole Bible in an instant, write notes and gather passages into your own studies. It works with MyBible-format modules and comes with the English King James Version. Everything stays on your computer — no account and no ads.",
     macHeading: "macOS",
@@ -655,6 +724,25 @@ if (deliveryDownload) {
       deliveryDownload.hidden = false;
       document.getElementById("deliverytracker-release-info").hidden = false;
       document.getElementById("deliverytracker-pending").hidden = true;
+    })
+    .catch(() => { /* Keep the preparation notice if release status cannot be read. */ });
+}
+
+// The Windows build writes release.json after each upload, so the page always names the newest version.
+// Until the first upload, the download stays hidden.
+const sermonsearchVersion = document.getElementById("sermonsearch-version");
+if (sermonsearchVersion) {
+  fetch("release.json", { cache: "no-store" })
+    .then(response => {
+      if (!response.ok) throw new Error("Release status unavailable");
+      return response.json();
+    })
+    .then(release => {
+      sermonsearchVersion.textContent = `${release.version} (${release.build})`;
+      document.getElementById("sermonsearch-version-date").textContent = release.released_at.slice(0, 10);
+      document.getElementById("sermonsearch-release-info").hidden = false;
+      document.getElementById("sermonsearch-download").hidden = false;
+      document.getElementById("sermonsearch-pending").hidden = true;
     })
     .catch(() => { /* Keep the preparation notice if release status cannot be read. */ });
 }
